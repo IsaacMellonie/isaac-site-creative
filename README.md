@@ -1,19 +1,14 @@
 # Isaac Eveans Mellonie portfolio
 
-A minimal, one-page web development portfolio built with HTML, CSS, JavaScript, and Vite.
+A minimal, one-page web development portfolio built with HTML, CSS, and JavaScript.
 
 ## Run locally
 
-```sh
-npm install
-npm run dev
-```
-
-Use `npm run build` for a production build.
+Serve the repository root with a local static server such as `python -m http.server 8000`.
 
 ## Deploy to GitHub Pages
 
-In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. Pushing to `main` then runs `.github/workflows/deploy.yml`, which publishes the Vite `dist` directory. The custom domain is included in `public/CNAME` so it is copied into the build.
+In the repository's **Settings → Pages**, set **Build and deployment → Source** to **Deploy from a branch**, choose `main` and `/(root)`, and save. GitHub Pages then serves the committed files directly. Keep the custom domain set to `isaacmellonie.com`; its `CNAME` file is at the repository root.
 
 ## Next content updates
 

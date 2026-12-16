@@ -30,8 +30,8 @@ h2 { margin-bottom: 1.5rem; font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: 
 .quiet { max-width: 450px; color: #62665d; line-height: 1.7; }
 .text-link { font-weight: 600; text-decoration-thickness: 1px; }
 .text-link:hover { color: #555951; }
-#photography .shell { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-#photography .shell > .eyebrow { grid-column: 1 / -1; margin-bottom: .5rem; }
+#photography .shell > .eyebrow { margin-bottom: 1.5rem; }
+.folio-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .folio-series { display: contents; }
 .folio-cover { position: relative; display: block; order: 1; width: 100%; aspect-ratio: 4 / 5; padding: 0; overflow: hidden; border: 0; background: #252622; color: #fff; text-align: left; cursor: pointer; }
 .folio-cover::after { content: ""; position: absolute; inset: 0; z-index: 0; background: rgba(0,0,0,.2); pointer-events: none; transition: background-color .4s ease; }
@@ -79,8 +79,8 @@ h2 { margin-bottom: 1.5rem; font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: 
 @media (max-width: 700px) { .shell { width: min(100% - 2rem, 1080px); } .nav { min-height: 72px; } .nav-links { gap: 1rem; } .section-layout { grid-template-columns: 1fr; gap: .5rem; } .section-content { padding-top: 0; } .hero { padding-block: 7rem; } }
 @media (max-width: 430px) { .nav { align-items: start; flex-direction: column; justify-content: center; padding-block: 1rem; gap: .8rem; } .nav-links { width: 100%; justify-content: space-between; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
-@media (max-width: 800px) { #photography .shell { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 800px) { .folio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) { .photo-gallery { columns: 2; } }
 @media (max-width: 430px) { .photo-gallery { columns: 1; } }
-@media (max-width: 600px) { #photography .shell { grid-template-columns: 1fr; } .folio-cover-title, .folio-placeholder h3 { font-size: clamp(2.5rem, 10vw, 4rem); } }
+@media (max-width: 600px) { .folio-grid { grid-template-columns: 1fr; } .folio-cover-title, .folio-placeholder h3 { font-size: clamp(2.5rem, 10vw, 4rem); } }
 @media (hover: none) { .photo-viewer.is-expanded .photo-viewer-close { opacity: 1; pointer-events: auto; } }

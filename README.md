@@ -4,7 +4,7 @@ A minimal, one-page web development portfolio built with HTML, CSS, and JavaScri
 
 ## Run locally
 
-Serve the repository root with a local static server such as `python -m http.server 8000`.
+Install dependencies with `npm ci`, then run `npm run dev`. Vite prints the local URL.
 
 ## Deploy to GitHub Pages
 
